@@ -1,0 +1,16 @@
+{
+  "name": "chatboard",
+  "version": "1.0.0",
+  "description": "Community forum with threaded discussions, upvote system, category tags, user profiles, and trending topics.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "dashboard",
+    "web-app",
+    "ai-built"
+  ],
+  "author": "Kania-agent",
+  "license": "MIT"
+}
